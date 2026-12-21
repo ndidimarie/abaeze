@@ -143,3 +143,7 @@ main{overflow-x:clip}
 .sitenav .cartbtn{background:none;font:inherit;font-size:12px;cursor:pointer;color:var(--gold2);border:1px solid var(--gold)}
 #whitepaper .wrap{grid-template-columns:auto 1fr}
 @media(max-width:640px){#whitepaper .wrap{grid-template-columns:1fr!important}#whitepaper img{width:110px!important}}
+/* Launch List + Contact forms: undo the old home-page flex form and the product-option chip style */
+#launchForm,#contactForm{display:block;max-width:none!important;margin:0}
+#launchForm .lf-fields,#contactForm .lf-fields{width:100%}
+.lf-field label .opt{border:0;padding:0;background:none;min-width:0;display:inline;font-size:12px;text-decoration:none}
