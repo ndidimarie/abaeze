@@ -147,3 +147,12 @@ main{overflow-x:clip}
 #launchForm,#contactForm{display:block;max-width:none!important;margin:0}
 #launchForm .lf-fields,#contactForm .lf-fields{width:100%}
 .lf-field label .opt{border:0;padding:0;background:none;min-width:0;display:inline;font-size:12px;text-decoration:none}
+/* Mailchimp forms */
+.mcform{display:block;max-width:none!important;margin:0}
+.mcform .optl{color:var(--muted);text-transform:none;letter-spacing:0;font-weight:400}
+.mcbtn{width:100%;justify-content:center;border:0;cursor:pointer;margin-top:6px}
+.mcbtn:disabled{opacity:.6;cursor:wait}
+.mcerr{color:#ff9b8a;font-size:14px;margin-top:10px}
+.mcfine{color:var(--muted);font-size:12px;margin-top:12px}
+.mcthanks{color:var(--gold2);font-size:17px;text-align:center;padding:30px 10px;font-family:Cinzel,serif;letter-spacing:.04em}
+.cta .formcard{margin-top:30px}

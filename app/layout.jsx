@@ -1,6 +1,4 @@
-import Script from "next/script";
 import "./legacy.css";
-import "./shop.css";
 import "./site.css";
 import Providers from "@/components/Providers";
 import Header from "@/components/Header";
@@ -11,7 +9,7 @@ export const metadata = {
   title: { default: "ABAEZE — Band of Kings", template: "%s · ABAEZE" },
   description: "ABAEZE, the Band of Kings — a decentralized ownership economy powered by ABC, Abaeze Core. The chosen choose themselves.",
   icons: { icon: "/coin-192.png", apple: "/coin-192.png" },
-  openGraph: { images: ["https://static.wixstatic.com/media/c11158_bab92690c3a94115a6e59508f42dcf53~mv2.png"] },
+  openGraph: { images: ["/og.jpg"] },
   twitter: { card: "summary_large_image" },
 };
 
@@ -28,7 +26,6 @@ export default function RootLayout({ children }) {
           <main>{children}</main>
           <Footer />
         </Providers>
-        <Script type="module" src="/js/cart-ui.js" strategy="afterInteractive" />
       </body>
     </html>
   );

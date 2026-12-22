@@ -1,4 +1,8 @@
-// Markup the existing Wix-backed scripts attach to (/js/launch.js, /js/join.js, /js/contact.js).
+import MailchimpForm from "./MailchimpForm";
+
+const NAME = { name: "FNAME", label: "First name", placeholder: "First name", auto: "given-name" };
+const EMAIL = { name: "EMAIL", label: "Email", type: "email", placeholder: "Your email address", required: true, auto: "email" };
+
 export function LaunchList() {
   return (
     <section id="launch" className="launch"><div className="wrap launch-grid">
@@ -11,12 +15,9 @@ export function LaunchList() {
       </div>
       <div className="lcard">
         <h3 className="goldtext">SECURE YOUR SPOT</h3>
-        <form id="launchForm" noValidate>
-          <div className="lf-fields"><div className="lf-field"><input type="email" placeholder="Your email address" disabled aria-label="Loading sign-up form" /></div></div>
-          <button type="submit" className="btn btn-gold">Notify Me at Launch</button>
-        </form>
-        <p id="launchError" role="alert"></p>
-        <div id="launchThanks" role="status"></div>
+        <MailchimpForm source="Launch List" submitText="Notify Me at Launch"
+          thanks="You're on the ABC Launch List. We'll email you when presale details are announced."
+          fields={[NAME, EMAIL, { name: "PAYWITH", label: "I'd most likely pay with", type: "select", options: ["Ethereum (ETH)", "Solana (SOL)", "Bitcoin (BTC)", "USDC", "Not sure yet"] }]} />
       </div>
     </div></section>
   );
@@ -28,12 +29,18 @@ export function JoinForm() {
       <div className="eyebrow">ABAEZE · Band of Kings</div>
       <h2>The chosen <span className="goldtext">choose themselves.</span></h2>
       <div className="verbs">BUILD · OWN · LEARN · TRADE · CREATE · VERIFY · GOVERN</div>
-      <form id="joinForm" noValidate>
-        <div className="jf-fields"><div className="jf-field"><input type="email" placeholder="Your email address" disabled aria-label="Loading sign-up form" /></div></div>
-        <button type="submit" className="btn btn-gold" style={{ border: 0, cursor: "pointer" }}>Get Early Access</button>
-      </form>
-      <p id="joinError" className="jf-formerr" role="alert"></p>
-      <div id="joinThanks" className="thanks" role="status"></div>
+      <div className="lcard formcard" style={{ textAlign: "left" }}>
+        <MailchimpForm source="Member" submitText="Become a Member" thanks="Welcome to the Band of Kings. We'll be in touch." fields={[NAME, EMAIL]} />
+      </div>
     </div></section>
+  );
+}
+
+export function ContactForm() {
+  return (
+    <div className="lcard formcard">
+      <MailchimpForm source="Contact" submitText="Send Message" thanks="Thanks. Your message is in, and we'll get back to you soon."
+        fields={[{ ...NAME, label: "Name", placeholder: "Your name" }, EMAIL, { name: "MESSAGE", label: "Message", type: "textarea", placeholder: "How can we help? (up to 255 characters)", required: true }]} />
+    </div>
   );
 }

@@ -91,16 +91,6 @@ export default function Home() {
 
       <LaunchList />
 
-      <section id="shop" className="shopstrip"><div className="wrap">
-        <div className="sshead"><div>
-          <div className="eyebrow">The Official Collection</div>
-          <h2>Wear the <span className="goldtext">crown.</span></h2>
-          <div className="ssgive"><b className="goldtext">50%</b><span>of every purchase goes back into the ABAEZE platform.</span></div>
-        </div>
-        <div className="ssctl"><button type="button" className="ssarrow" data-dir="-1" aria-label="Scroll left">←</button><button type="button" className="ssarrow" data-dir="1" aria-label="Scroll right">→</button><a href="/shop/" className="btn btn-gold">Shop all</a></div>
-        </div>
-        <div className="strip" id="strip"></div>
-      </div></section>
 
       <section id="whitepaper"><div className="wrap" style={{ display: "grid", gridTemplateColumns: "auto 1fr", gap: 50, alignItems: "center" }}>
         <img src={COIN} alt="" style={{ width: 160 }} />
@@ -113,8 +103,6 @@ export default function Home() {
       </div></section>
 
       <Script src="/js/home.js" strategy="afterInteractive" />
-      <Script type="module" src="/js/launch.js" strategy="afterInteractive" />
-      <Script type="module" src="/js/shop-strip.js" strategy="afterInteractive" />
     </>
   );
 }

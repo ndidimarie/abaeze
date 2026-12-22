@@ -1,4 +1,3 @@
-import Script from "next/script";
 import PageHero from "@/components/PageHero";
 import WalletButton from "@/components/WalletButton";
 import { LaunchList } from "@/components/Forms";
@@ -31,7 +30,6 @@ export default function Presale() {
         <div className="warnbox"><b>Stay safe:</b> ABAEZE will never DM you, ask for your recovery phrase, or ask you to send crypto to an address that isn&apos;t published on abaeze.com.</div>
       </div></section>
       <LaunchList />
-      <Script type="module" src="/js/launch.js" strategy="afterInteractive" />
     </>
   );
 }

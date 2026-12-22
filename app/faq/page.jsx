@@ -13,7 +13,6 @@ const QA = [
   ["Is ABC an investment?", "ABC is designed for use inside the ecosystem. It has no guaranteed yield, price floor or appreciation, and nothing on this site is investment advice."],
   ["How is the treasury protected?", "The Foundation's allocation is held in published multi-signature wallets with spending mandates and regular public reporting. Team tokens are locked in an on-chain vesting contract."],
   ["What wallet should I use?", "Any Ethereum wallet that supports Base. MetaMask and Coinbase Wallet are the most common. Our How to Get Started page walks you through it."],
-  ["Where does merch money go?", "50% of proceeds from the official ABAEZE shop go back into building the platform."],
   ["Where can I read the details?", "Download the White Paper V1.0 from the White Paper page."],
 ];
 
